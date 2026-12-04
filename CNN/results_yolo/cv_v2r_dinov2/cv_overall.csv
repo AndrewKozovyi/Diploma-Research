@@ -1,0 +1,3 @@
+split,n_images,folds,pooled_top1,top1_95CI,fold_top1_mean,fold_top1_std,pooled_top3,pooled_top5
+random,890,5,0.794,"[0.767, 0.820]",0.794,0.011,0.926,0.961
+group,890,5,0.665,"[0.634, 0.695]",0.666,0.044,0.839,0.910

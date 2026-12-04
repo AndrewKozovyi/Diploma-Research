@@ -1,0 +1,110 @@
+Оригіналів у пулі: 890
+  Allosaurus     фото по фолдах: [17, 17, 17, 17, 17]
+  Camarasaurus   фото по фолдах: [7, 8, 8, 8, 7]
+  Camptosaurus   фото по фолдах: [15, 15, 15, 15, 15]
+  Deinonychus    фото по фолдах: [10, 10, 11, 11, 11]
+  Edmontosaurus  фото по фолдах: [20, 20, 19, 19, 20]
+  Monoclonius    фото по фолдах: [26, 26, 26, 26, 26]
+  Stegosaurus    фото по фолдах: [29, 28, 29, 29, 28]
+  Torosaurus     фото по фолдах: [18, 17, 17, 17, 17]
+  Triceratops    фото по фолдах: [24, 24, 24, 24, 23]
+  Tyrannosaurus  фото по фолдах: [13, 12, 13, 13, 12]
+random\fold0: {'train': 620, 'test': 179, 'val': 91}, витоків: 0
+random\fold1: {'val': 92, 'train': 621, 'test': 177}, витоків: 0
+random\fold2: {'test': 179, 'train': 620, 'val': 91}, витоків: 0
+random\fold3: {'train': 620, 'test': 179, 'val': 91}, витоків: 0
+random\fold4: {'val': 92, 'test': 176, 'train': 622}, витоків: 0
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:431: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:437: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+random_fold0_s0 epoch 1: train 1.880 | val loss 1.330 | val acc 0.571
+random_fold0_s0 epoch 2: train 1.102 | val loss 0.970 | val acc 0.692
+random_fold0_s0 epoch 3: train 0.864 | val loss 0.857 | val acc 0.747
+random_fold0_s0 epoch 4: train 0.716 | val loss 0.815 | val acc 0.769
+random_fold0_s0 epoch 5: train 0.613 | val loss 0.705 | val acc 0.747
+random_fold0_s0 epoch 6: train 0.610 | val loss 0.947 | val acc 0.736
+random_fold0_s0 epoch 7: train 0.582 | val loss 0.780 | val acc 0.780
+random_fold0_s0 epoch 8: train 0.571 | val loss 0.758 | val acc 0.736
+random_fold0_s0 epoch 9: train 0.554 | val loss 0.777 | val acc 0.769
+random_fold0_s0 epoch 10: train 0.543 | val loss 0.748 | val acc 0.747
+random_fold0_s0 epoch 11: train 0.537 | val loss 0.767 | val acc 0.780
+random_fold0_s0 epoch 12: train 0.535 | val loss 0.738 | val acc 0.780
+random_fold0_s0 epoch 13: train 0.533 | val loss 0.759 | val acc 0.747
+random_fold0_s0 epoch 14: train 0.527 | val loss 0.715 | val acc 0.769
+random_fold0_s0 epoch 15: train 0.527 | val loss 0.707 | val acc 0.769
+random_fold0_s0 epoch 16: train 0.526 | val loss 0.675 | val acc 0.780
+random_fold0_s0 epoch 17: train 0.526 | val loss 0.704 | val acc 0.769
+random_fold0_s0 epoch 18: train 0.524 | val loss 0.698 | val acc 0.769
+random_fold0_s0 epoch 19: train 0.524 | val loss 0.693 | val acc 0.780
+random_fold0_s0 epoch 20: train 0.523 | val loss 0.693 | val acc 0.780
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:437: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+>>> random_fold0: top1 0.810
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:431: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+random_fold1_s0 epoch 1: train 1.862 | val loss 1.093 | val acc 0.663
+random_fold1_s0 epoch 2: train 1.102 | val loss 1.025 | val acc 0.674
+random_fold1_s0 epoch 3: train 0.816 | val loss 0.771 | val acc 0.761
+random_fold1_s0 epoch 4: train 0.706 | val loss 0.722 | val acc 0.750
+random_fold1_s0 epoch 5: train 0.630 | val loss 0.727 | val acc 0.772
+random_fold1_s0 epoch 6: train 0.602 | val loss 0.669 | val acc 0.815
+random_fold1_s0 epoch 7: train 0.584 | val loss 0.654 | val acc 0.804
+random_fold1_s0 epoch 8: train 0.581 | val loss 0.631 | val acc 0.783
+random_fold1_s0 epoch 9: train 0.562 | val loss 0.645 | val acc 0.837
+random_fold1_s0 epoch 10: train 0.548 | val loss 0.650 | val acc 0.815
+random_fold1_s0 epoch 11: train 0.539 | val loss 0.658 | val acc 0.783
+random_fold1_s0 epoch 12: train 0.535 | val loss 0.659 | val acc 0.783
+random_fold1_s0 epoch 13: train 0.532 | val loss 0.649 | val acc 0.783
+random_fold1_s0 epoch 14: train 0.530 | val loss 0.621 | val acc 0.793
+random_fold1_s0 epoch 15: train 0.532 | val loss 0.625 | val acc 0.793
+random_fold1_s0 epoch 16: train 0.529 | val loss 0.621 | val acc 0.804
+random_fold1_s0 epoch 17: train 0.525 | val loss 0.627 | val acc 0.793
+random_fold1_s0 epoch 18: train 0.525 | val loss 0.624 | val acc 0.815
+random_fold1_s0 epoch 19: train 0.524 | val loss 0.620 | val acc 0.815
+random_fold1_s0 epoch 20: train 0.525 | val loss 0.621 | val acc 0.815
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:437: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+>>> random_fold1: top1 0.785
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:431: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+random_fold2_s0 epoch 1: train 1.835 | val loss 1.176 | val acc 0.560
+random_fold2_s0 epoch 2: train 1.122 | val loss 1.227 | val acc 0.681
+random_fold2_s0 epoch 3: train 0.823 | val loss 0.896 | val acc 0.670
+random_fold2_s0 epoch 4: train 0.723 | val loss 0.868 | val acc 0.758
+random_fold2_s0 epoch 5: train 0.636 | val loss 0.806 | val acc 0.714
+random_fold2_s0 epoch 6: train 0.590 | val loss 0.732 | val acc 0.769
+random_fold2_s0 epoch 7: train 0.584 | val loss 0.758 | val acc 0.758
+random_fold2_s0 epoch 8: train 0.572 | val loss 0.742 | val acc 0.780
+random_fold2_s0 epoch 9: train 0.552 | val loss 0.738 | val acc 0.802
+random_fold2_s0 epoch 10: train 0.549 | val loss 0.742 | val acc 0.769
+random_fold2_s0 epoch 11: train 0.541 | val loss 0.698 | val acc 0.824
+random_fold2_s0 epoch 12: train 0.536 | val loss 0.685 | val acc 0.824
+random_fold2_s0 epoch 13: train 0.529 | val loss 0.680 | val acc 0.824
+random_fold2_s0 epoch 14: train 0.532 | val loss 0.661 | val acc 0.824
+random_fold2_s0 epoch 15: train 0.525 | val loss 0.656 | val acc 0.813
+random_fold2_s0 epoch 16: train 0.529 | val loss 0.664 | val acc 0.824
+random_fold2_s0 epoch 17: train 0.525 | val loss 0.664 | val acc 0.824
+random_fold2_s0 epoch 18: train 0.525 | val loss 0.655 | val acc 0.835
+random_fold2_s0 epoch 19: train 0.524 | val loss 0.651 | val acc 0.835
+random_fold2_s0 epoch 20: train 0.524 | val loss 0.651 | val acc 0.835
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:437: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+>>> random_fold2: top1 0.799
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:431: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+random_fold3_s0 epoch 1: train 1.848 | val loss 1.113 | val acc 0.692
+random_fold3_s0 epoch 2: train 1.159 | val loss 0.940 | val acc 0.725
+random_fold3_s0 epoch 3: train 0.833 | val loss 0.921 | val acc 0.747
+random_fold3_s0 epoch 4: train 0.680 | val loss 0.755 | val acc 0.813
+random_fold3_s0 epoch 5: train 0.626 | val loss 0.744 | val acc 0.813
+random_fold3_s0 epoch 6: train 0.594 | val loss 0.626 | val acc 0.824
+random_fold3_s0 epoch 7: train 0.574 | val loss 0.677 | val acc 0.780
+random_fold3_s0 epoch 8: train 0.557 | val loss 0.684 | val acc 0.824
+random_fold3_s0 epoch 9: train 0.550 | val loss 0.640 | val acc 0.835

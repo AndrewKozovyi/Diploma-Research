@@ -1,0 +1,11 @@
+true\pred,Allosaurus,Camarasaurus,Camptosaurus,Deinonychus,Edmontosaurus,Monoclonius,Stegosaurus,Torosaurus,Triceratops,Tyrannosaurus
+Allosaurus,45,3,8,8,1,3,12,3,0,2
+Camarasaurus,7,2,5,2,1,0,16,2,1,2
+Camptosaurus,6,1,42,2,4,6,12,0,1,1
+Deinonychus,4,1,0,31,3,4,0,3,3,4
+Edmontosaurus,0,4,0,1,55,8,5,7,15,3
+Monoclonius,0,0,1,0,1,120,2,1,5,0
+Stegosaurus,6,3,12,3,1,1,106,3,8,0
+Torosaurus,0,0,3,0,4,0,2,74,2,1
+Triceratops,0,0,1,2,7,5,7,8,87,2
+Tyrannosaurus,4,0,3,0,9,7,2,2,6,30

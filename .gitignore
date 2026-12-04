@@ -88,6 +88,7 @@ out/
 /datasets/cv5/
 /datasets/cv5_v2/
 /datasets/ood/
+/datasets/cv5_v2r/
 *.cache
 
 # Ваги проміжних прогонів експериментів (фінальна модель -34 зберігається)

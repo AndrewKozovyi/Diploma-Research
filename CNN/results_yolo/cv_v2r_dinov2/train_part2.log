@@ -1,0 +1,67 @@
+Оригіналів у пулі: 890
+  Allosaurus     фото по фолдах: [17, 17, 17, 17, 17]
+  Camarasaurus   фото по фолдах: [7, 8, 8, 8, 7]
+  Camptosaurus   фото по фолдах: [15, 15, 15, 15, 15]
+  Deinonychus    фото по фолдах: [10, 10, 11, 11, 11]
+  Edmontosaurus  фото по фолдах: [20, 20, 19, 19, 20]
+  Monoclonius    фото по фолдах: [26, 26, 26, 26, 26]
+  Stegosaurus    фото по фолдах: [29, 28, 29, 29, 28]
+  Torosaurus     фото по фолдах: [18, 17, 17, 17, 17]
+  Triceratops    фото по фолдах: [24, 24, 24, 24, 23]
+  Tyrannosaurus  фото по фолдах: [13, 12, 13, 13, 12]
+random\fold0: {'train': 620, 'test': 179, 'val': 91}, витоків: 0
+random\fold1: {'val': 92, 'train': 621, 'test': 177}, витоків: 0
+random\fold2: {'test': 179, 'train': 620, 'val': 91}, витоків: 0
+random\fold3: {'train': 620, 'test': 179, 'val': 91}, витоків: 0
+random\fold4: {'val': 92, 'test': 176, 'train': 622}, витоків: 0
+  Allosaurus     фото по фолдах: [16, 16, 20, 16, 17]
+  Camarasaurus   фото по фолдах: [4, 19, 5, 5, 5]
+  Camptosaurus   фото по фолдах: [15, 15, 15, 15, 15]
+  Deinonychus    фото по фолдах: [10, 11, 10, 11, 11]
+  Edmontosaurus  фото по фолдах: [20, 19, 20, 20, 19]
+  Monoclonius    фото по фолдах: [26, 26, 26, 26, 26]
+  Stegosaurus    фото по фолдах: [29, 29, 28, 29, 28]
+  Torosaurus     фото по фолдах: [17, 17, 18, 17, 17]
+  Triceratops    фото по фолдах: [24, 24, 24, 23, 24]
+  Tyrannosaurus  фото по фолдах: [13, 12, 13, 12, 13]
+group\fold0: {'train': 624, 'test': 174, 'val': 92}, витоків: 0
+group\fold1: {'test': 188, 'train': 611, 'val': 91}, витоків: 0
+group\fold2: {'train': 621, 'val': 90, 'test': 179}, витоків: 0
+group\fold3: {'train': 624, 'test': 174, 'val': 92}, витоків: 0
+group\fold4: {'train': 624, 'val': 91, 'test': 175}, витоків: 0
+>>> random_fold0: top1 0.810
+>>> random_fold1: top1 0.785
+>>> random_fold2: top1 0.799
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:431: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:437: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+random_fold3_s0 epoch 1: train 1.848 | val loss 1.113 | val acc 0.692
+random_fold3_s0 epoch 2: train 1.159 | val loss 0.941 | val acc 0.725
+random_fold3_s0 epoch 3: train 0.833 | val loss 0.923 | val acc 0.747
+random_fold3_s0 epoch 4: train 0.680 | val loss 0.766 | val acc 0.813
+random_fold3_s0 epoch 5: train 0.626 | val loss 0.741 | val acc 0.824
+random_fold3_s0 epoch 6: train 0.595 | val loss 0.626 | val acc 0.824
+random_fold3_s0 epoch 7: train 0.575 | val loss 0.671 | val acc 0.780
+random_fold3_s0 epoch 8: train 0.557 | val loss 0.681 | val acc 0.813
+random_fold3_s0 epoch 9: train 0.550 | val loss 0.638 | val acc 0.835
+random_fold3_s0 epoch 10: train 0.544 | val loss 0.637 | val acc 0.802
+random_fold3_s0 epoch 11: train 0.539 | val loss 0.614 | val acc 0.835
+random_fold3_s0 epoch 12: train 0.538 | val loss 0.620 | val acc 0.835
+random_fold3_s0 epoch 13: train 0.532 | val loss 0.584 | val acc 0.824
+random_fold3_s0 epoch 14: train 0.526 | val loss 0.576 | val acc 0.846
+random_fold3_s0 epoch 15: train 0.527 | val loss 0.585 | val acc 0.813
+random_fold3_s0 epoch 16: train 0.526 | val loss 0.563 | val acc 0.857
+random_fold3_s0 epoch 17: train 0.525 | val loss 0.567 | val acc 0.824
+random_fold3_s0 epoch 18: train 0.523 | val loss 0.569 | val acc 0.846
+random_fold3_s0 epoch 19: train 0.524 | val loss 0.571 | val acc 0.835
+random_fold3_s0 epoch 20: train 0.523 | val loss 0.572 | val acc 0.835
+D:\projects\Diploma\.venv\Lib\site-packages\torch\utils\data\dataloader.py:437: UserWarning: This DataLoader will create 6 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+>>> random_fold3: top1 0.782
