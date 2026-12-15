@@ -93,5 +93,7 @@ out/
 
 # Ваги проміжних прогонів експериментів (фінальна модель -34 зберігається)
 /CNN/results_yolo/**/weights/
+# ONNX для апки (340 МБ + 176 МБ) лежать у GitHub Release model-v2 репо Dino-Predictor
+/CNN/results_yolo/app_export/*.onnx
 !/CNN/results_yolo/yolo_11_selected_9_classes-150-34/weights/
 !/CNN/results_yolo/yolo_11_selected_9_classes_improved_bg-150/weights/

@@ -1,0 +1,143 @@
+{'ID_val': 127, 'ID_test': 143, 'near_tune': 123, 'near_eval': 105, 'far_tune': 48, 'far_eval': 48, 'far_raw_tune': 52, 'far_raw_eval': 56}
+YOLO11m 0 done
+YOLO11m 1 done
+YOLO11m 2 done
+YOLO26m 0 done
+YOLO26m 1 done
+YOLO26m 2 done
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\andri/.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+DINOv2 ViT-B ft 0 done
+DINOv2 ViT-B ft 1 done
+DINOv2 ViT-B ft 2 done
+DINOv2 ViT-B ft, 8 blocks 0 done
+DINOv2 ViT-B ft, 8 blocks 1 done
+DINOv2 ViT-B ft, 8 blocks 2 done
+      variant      method      ood  AUROC  AUROC_lo  AUROC_hi  diff_vs_Mahalanobis_lo  diff_vs_Mahalanobis_hi
+      1 model         MSP     near  0.809     0.752     0.857                  -0.062                   0.027
+      1 model    MaxLogit     near  0.812     0.758     0.860                  -0.055                   0.027
+      1 model      Energy     near  0.812     0.757     0.861                  -0.056                   0.030
+      1 model         kNN     near  0.861     0.815     0.903                   0.006                   0.070
+      1 model Mahalanobis     near  0.824     0.769     0.871                   0.000                   0.000
+      1 model         MSP      far  0.841     0.776     0.899                  -0.105                  -0.007
+      1 model    MaxLogit      far  0.850     0.784     0.907                  -0.094                   0.000
+      1 model      Energy      far  0.848     0.783     0.904                  -0.095                   0.001
+      1 model         kNN      far  0.931     0.887     0.966                   0.007                   0.067
+      1 model Mahalanobis      far  0.896     0.842     0.941                   0.000                   0.000
+      1 model         MSP  far_raw  0.913     0.873     0.948                  -0.101                  -0.036
+      1 model    MaxLogit  far_raw  0.919     0.881     0.953                  -0.093                  -0.031
+      1 model      Energy  far_raw  0.923     0.885     0.956                  -0.091                  -0.026
+      1 model         kNN  far_raw  0.985     0.971     0.995                  -0.005                   0.019
+      1 model Mahalanobis  far_raw  0.979     0.963     0.992                   0.000                   0.000
+      1 model         MSP near+far  0.819     0.770     0.863                  -0.065                   0.011
+      1 model    MaxLogit near+far  0.824     0.776     0.869                  -0.059                   0.012
+      1 model      Energy near+far  0.823     0.775     0.867                  -0.060                   0.012
+      1 model         kNN near+far  0.883     0.842     0.919                   0.009                   0.065
+      1 model Mahalanobis near+far  0.846     0.798     0.888                   0.000                   0.000
+ensemble of 3         MSP     near  0.817     0.761     0.865                  -0.059                   0.023
+ensemble of 3    MaxLogit     near  0.827     0.775     0.874                  -0.047                   0.030
+ensemble of 3      Energy     near  0.828     0.775     0.876                  -0.045                   0.031
+ensemble of 3         kNN     near  0.841     0.793     0.885                  -0.024                   0.041
+ensemble of 3 Mahalanobis     near  0.835     0.783     0.880                   0.000                   0.000
+ensemble of 3         MSP      far  0.820     0.754     0.877                  -0.146                  -0.042
+ensemble of 3    MaxLogit      far  0.836     0.771     0.894                  -0.126                  -0.027
+ensemble of 3      Energy      far  0.839     0.773     0.895                  -0.124                  -0.026
+ensemble of 3         kNN      far  0.913     0.867     0.952                  -0.026                   0.028
+ensemble of 3 Mahalanobis      far  0.913     0.865     0.954                   0.000                   0.000
+ensemble of 3         MSP  far_raw  0.904     0.861     0.941                  -0.114                  -0.040
+ensemble of 3    MaxLogit  far_raw  0.912     0.873     0.948                  -0.104                  -0.034
+ensemble of 3      Energy  far_raw  0.907     0.868     0.943                  -0.109                  -0.039
+ensemble of 3         kNN  far_raw  0.968     0.946     0.986                  -0.027                   0.005
+ensemble of 3 Mahalanobis  far_raw  0.980     0.962     0.993                   0.000                   0.000
+ensemble of 3         MSP near+far  0.818     0.767     0.863                  -0.079                  -0.004
+ensemble of 3    MaxLogit near+far  0.830     0.783     0.875                  -0.066                   0.006
+ensemble of 3      Energy near+far  0.831     0.783     0.875                  -0.064                   0.008
+ensemble of 3         kNN near+far  0.864     0.820     0.903                  -0.022                   0.032
+ensemble of 3 Mahalanobis near+far  0.859     0.813     0.898                   0.000                   0.000
+ood                                                   near    far  far_raw
+model                     variant       method                            
+YOLO11m                   1 model       MSP          0.772  0.769    0.761
+                                        MaxLogit     0.788  0.802    0.793
+                                        Energy       0.789  0.805    0.796
+                                        kNN          0.797  0.805    0.883
+                                        Mahalanobis  0.511  0.548    0.837
+                          ensemble of 3 MSP          0.782  0.800    0.819
+                                        MaxLogit     0.811  0.825    0.821
+                                        Energy       0.809  0.827    0.821
+                                        kNN          0.819  0.828    0.922
+                                        Mahalanobis  0.517  0.568    0.867
+YOLO26m                   1 model       MSP          0.783  0.761    0.777
+                                        MaxLogit     0.804  0.792    0.821
+                                        Energy       0.805  0.795    0.826
+                                        kNN          0.814  0.814    0.910
+                                        Mahalanobis  0.567  0.600    0.877
+                          ensemble of 3 MSP          0.800  0.795    0.862
+                                        MaxLogit     0.829  0.812    0.845
+                                        Energy       0.830  0.814    0.842
+                                        kNN          0.836  0.842    0.944
+                                        Mahalanobis  0.585  0.632    0.914
+DINOv2 ViT-B ft           1 model       MSP          0.803  0.763    0.857
+                                        MaxLogit     0.803  0.762    0.858
+                                        Energy       0.794  0.755    0.845
+                                        kNN          0.824  0.903    0.965
+                                        Mahalanobis  0.820  0.878    0.974
+                          ensemble of 3 MSP          0.819  0.780    0.871
+                                        MaxLogit     0.821  0.780    0.878
+                                        Energy       0.816  0.775    0.870
+                                        kNN          0.839  0.919    0.974
+                                        Mahalanobis  0.836  0.893    0.982
+DINOv2 ViT-B ft, 8 blocks 1 model       MSP          0.808  0.813    0.887
+                                        MaxLogit     0.809  0.817    0.889
+                                        Energy       0.807  0.814    0.882
+                                        kNN          0.828  0.895    0.956
+                                        Mahalanobis  0.816  0.900    0.972
+                          ensemble of 3 MSP          0.817  0.820    0.904
+                                        MaxLogit     0.827  0.836    0.912
+                                        Energy       0.828  0.839    0.907
+                                        kNN          0.841  0.913    0.968
+                                        Mahalanobis  0.835  0.913    0.980
+                    model       variant      method  Youden_ID_accepted  Youden_OOD_rejected  Youden_acc_accepted
+                  YOLO11m       1 model         MSP               0.569                0.856                0.912
+                  YOLO11m       1 model    MaxLogit               0.662                0.791                0.893
+                  YOLO11m       1 model      Energy               0.657                0.800                0.889
+                  YOLO11m       1 model         kNN               0.681                0.780                0.877
+                  YOLO11m       1 model Mahalanobis               0.720                0.322                0.763
+                  YOLO11m ensemble of 3         MSP               0.622                0.863                0.944
+                  YOLO11m ensemble of 3    MaxLogit               0.594                0.869                0.894
+                  YOLO11m ensemble of 3      Energy               0.664                0.824                0.884
+                  YOLO11m ensemble of 3         kNN               0.636                0.882                0.890
+                  YOLO11m ensemble of 3 Mahalanobis               0.469                0.529                0.791
+                  YOLO26m       1 model         MSP               0.695                0.715                0.910
+                  YOLO26m       1 model    MaxLogit               0.727                0.710                0.872
+                  YOLO26m       1 model      Energy               0.716                0.745                0.875
+                  YOLO26m       1 model         kNN               0.706                0.765                0.882
+                  YOLO26m       1 model Mahalanobis               0.646                0.434                0.782
+                  YOLO26m ensemble of 3         MSP               0.629                0.837                0.944
+                  YOLO26m ensemble of 3    MaxLogit               0.650                0.850                0.914
+                  YOLO26m ensemble of 3      Energy               0.825                0.641                0.864
+                  YOLO26m ensemble of 3         kNN               0.734                0.824                0.895
+                  YOLO26m ensemble of 3 Mahalanobis               0.860                0.209                0.780
+          DINOv2 ViT-B ft       1 model         MSP               0.667                0.786                0.945
+          DINOv2 ViT-B ft       1 model    MaxLogit               0.732                0.712                0.917
+          DINOv2 ViT-B ft       1 model      Energy               0.657                0.780                0.936
+          DINOv2 ViT-B ft       1 model         kNN               0.716                0.813                0.909
+          DINOv2 ViT-B ft       1 model Mahalanobis               0.704                0.804                0.888
+          DINOv2 ViT-B ft ensemble of 3         MSP               0.692                0.791                0.960
+          DINOv2 ViT-B ft ensemble of 3    MaxLogit               0.741                0.732                0.925
+          DINOv2 ViT-B ft ensemble of 3      Energy               0.657                0.784                0.957
+          DINOv2 ViT-B ft ensemble of 3         kNN               0.762                0.817                0.899
+          DINOv2 ViT-B ft ensemble of 3 Mahalanobis               0.671                0.902                0.906
+DINOv2 ViT-B ft, 8 blocks       1 model         MSP               0.683                0.806                0.951
+DINOv2 ViT-B ft, 8 blocks       1 model    MaxLogit               0.723                0.789                0.941
+DINOv2 ViT-B ft, 8 blocks       1 model      Energy               0.725                0.800                0.936
+DINOv2 ViT-B ft, 8 blocks       1 model         kNN               0.695                0.861                0.933
+DINOv2 ViT-B ft, 8 blocks       1 model Mahalanobis               0.667                0.858                0.937
+DINOv2 ViT-B ft, 8 blocks ensemble of 3         MSP               0.776                0.667                0.937
+DINOv2 ViT-B ft, 8 blocks ensemble of 3    MaxLogit               0.727                0.758                0.962
+DINOv2 ViT-B ft, 8 blocks ensemble of 3      Energy               0.692                0.843                0.960
+DINOv2 ViT-B ft, 8 blocks ensemble of 3         kNN               0.713                0.856                0.941
+DINOv2 ViT-B ft, 8 blocks ensemble of 3 Mahalanobis               0.685                0.876                0.949
