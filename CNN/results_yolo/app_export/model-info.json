@@ -83,9 +83,9 @@
     "rawTestPhotos": 109,
     "rawTestNoBoneFound": 2,
     "rawTestAccuracy": 0.8037383177570093,
-    "rawTestAccepted": 0.6448598130841121,
-    "rawTestAccuracyOnAccepted": 0.9130434782608695,
+    "rawTestAccepted": 0.6355140186915887,
+    "rawTestAccuracyOnAccepted": 0.9264705882352942,
     "farRawPhotos": 56,
-    "farRawRejectedWithBackgroundRemoval": 0.9285714285714286
+    "farRawRejectedWithBackgroundRemoval": 0.9464285714285714
   }
 }

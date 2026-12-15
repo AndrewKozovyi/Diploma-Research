@@ -3,7 +3,8 @@
 
   1. Фото -> EXIF-орієнтація -> RGB -> довша сторона не більша за WORK_SIDE (bicubic), щоб маска і компоненти
      не працювали з масивами на десятки мегапікселів; модель однаково бачить 224 px.
-  2. Маска фону u2net (як rembg.remove з моделлю u2net, яким робився датасет).
+  2. Маска фону u2net (як rembg.remove з моделлю u2net, яким робився датасет). Якщо краї фото чорні, кістка вже
+     вирізана (як у датасеті): u2net темну кістку на чорному часто не бачить, тому маска - за яскравістю.
   3. Компоненти маски, відсів лінійок і шкал, кістки - як у remove_bg_split_new.py.
   4. Найбільша кістка вирізається на чорному фоні з м'яким краєм і відступом.
   5. Тензор для класифікатора: коротка сторона -> 224 (bicubic), центральний кроп 224, /255.
@@ -21,11 +22,21 @@ U2NET_SIZE = 320
 U2NET_MEAN, U2NET_STD = (0.485, 0.456, 0.406), (0.229, 0.224, 0.225)
 INPUT_SIZE = 224
 WORK_SIDE = 1024
+BACKGROUND_LEVEL = 12
+CUT_OUT_BORDER_SHARE = 0.97
 
 _spec = importlib.util.spec_from_file_location(
     "remove_bg_split_new", os.path.join(os.path.dirname(os.path.abspath(__file__)), "remove_bg_split_new.py"))
 split = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(split)
+
+
+def is_cut_out(rgb):
+    h, w, _ = rgb.shape
+    b = max(2, round(min(h, w) * 0.01))
+    frame = np.concatenate([rgb[:b].reshape(-1, 3), rgb[-b:].reshape(-1, 3),
+                            rgb[:, :b].reshape(-1, 3), rgb[:, -b:].reshape(-1, 3)])
+    return (frame.max(axis=1) <= BACKGROUND_LEVEL).mean() >= CUT_OUT_BORDER_SHARE
 
 
 class Pipeline:
@@ -47,8 +58,11 @@ class Pipeline:
         scale = WORK_SIDE / max(img.size)
         if scale < 1:
             img = img.resize((round(img.width * scale), round(img.height * scale)), Image.BICUBIC)
-        alpha = self.mask(img)
         rgb = np.asarray(img)
+        if is_cut_out(rgb):
+            alpha = np.where(rgb.max(axis=2) > BACKGROUND_LEVEL, 255, 0).astype(np.uint8)
+        else:
+            alpha = self.mask(img)
         color = rgb * (alpha > 0)[..., None]
         rgba = np.dstack([color, alpha]).astype(np.uint8)
         found, _ = split.bones(rgba, color.astype(np.float32))
